@@ -1,0 +1,351 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="https://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="en">It sifts from Leaden Sieves</title>
+        <title type="sub" xml:lang="it">Edizione diplomatica digitale del testimone Amherst Manuscript #73</title>
+        <author ref="https://www.wikidata.org/wiki/Q51061">Emily Dickinson</author>
+        <respStmt xml:id="resp-panaro">
+          <resp>trascrizione diplomatica, codifica XML-TEI e commento metodologico</resp>
+          <persName ref="#camilla-panaro">Camilla Panaro</persName>
+        </respStmt>
+        <respStmt xml:id="resp-corvino">
+          <resp>supervisione scientifica</resp>
+          <persName ref="#antonio-corvino">Antonio Corvino</persName>
+        </respStmt>
+        <respStmt xml:id="resp-choice-lb-translation">
+          <resp>traduzione italiana di lavoro e codifica choice/orig/reg su lb per visualizzazione EVT2</resp>
+          <persName ref="#antonio-corvino">Antonio Corvino</persName>
+        </respStmt>
+        <respStmt xml:id="resp-amherst">
+          <resp>conservazione del manoscritto e fornitura dei surrogati digitali IIIF</resp>
+          <orgName ref="#amherst-asc">Amherst College Archives &amp; Special Collections</orgName>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="1.4">Versione EVT2 con trascrizione diplomatica e traduzione italiana codificate tramite choice/orig/reg su lb, evitando il problema noto di EVT2 con choice dentro soli elementi l.</edition>
+      </editionStmt>
+      <publicationStmt>
+        <publisher>
+          <orgName ref="#unisob">Università degli Studi Suor Orsola Benincasa</orgName>
+        </publisher>
+        <pubPlace>Napoli</pubPlace>
+        <date when="2026-06-24">24 giugno 2026</date>
+        <availability status="restricted">
+          <licence target="http://rightsstatements.org/page/NoC-US/1.0/">No Copyright - United States, per il contenuto primario dickinsoniano indicato nel record Amherst.</licence>
+          <p>File predisposto per uso accademico e di ricerca nell'ambito della tesi in Tecnologie per le Scienze del Testo. Le immagini sono richiamate dai servizi IIIF ufficiali di Amherst College.</p>
+        </availability>
+        <idno type="local">TEI-ED0073-THESIS-V1</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <msDesc xml:id="ms-ed0073">
+          <msIdentifier>
+            <country>United States</country>
+            <region>Massachusetts</region>
+            <settlement>Amherst</settlement>
+            <institution ref="#amherst-college">Amherst College</institution>
+            <repository ref="#amherst-asc">Archives &amp; Special Collections</repository>
+            <collection>Emily Dickinson Collection</collection>
+            <idno type="ACDC">ed0073</idno>
+            <idno type="local">Amherst Manuscript #73</idno>
+            <idno type="shelfmark">Box 1 Folder 73</idno>
+            <altIdentifier type="Franklin">
+              <idno>Franklin #291</idno>
+            </altIdentifier>
+            <altIdentifier type="Johnson">
+              <idno>Johnson Poems #311</idno>
+            </altIdentifier>
+            <altIdentifier type="URI">
+              <idno>https://acdc.amherst.edu/view/EmilyDickinson/ed0073</idno>
+            </altIdentifier>
+          </msIdentifier>
+          <msContents>
+            <summary>Testimone manoscritto autografo del componimento dickinsoniano noto dall'incipit <title xml:lang="en">It sifts from Leaden Sieves</title>.</summary>
+            <msItem n="1" xml:id="msitem-poem">
+              <author ref="https://www.wikidata.org/wiki/Q51061">Emily Dickinson</author>
+              <title type="incipit" xml:lang="en">It sifts from Leaden Sieves</title>
+              <textLang mainLang="en">English</textLang>
+              <incipit>It sifts from Leaden Sieves</incipit>
+              <note type="classification">Testimone identificato come Amherst Manuscript #73, Franklin #291, Johnson Poems #311.</note>
+              <note type="witness">La trascrizione qui proposta riguarda il testimone Amherst #73 e conserva la lineazione visibile nelle tre immagini digitali del record ACDC.</note>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc form="sheet">
+              <supportDesc>
+                <support>
+                  <p>Due fogli di carta color crema, non rigata, con scrittura a inchiostro. Il record digitale Amherst descrive l'oggetto come <q>2 sheets</q>.</p>
+                </support>
+                <extent>Tre immagini digitali IIIF riproducono le superfici rilevanti del documento.</extent>
+                <condition>
+                  <p>Il supporto presenta ingiallimento, pieghe orizzontali e verticali, e macchie brune concentrate soprattutto nella parte superiore. La terza immagine mostra una nota di provenienza in mano non autografa.</p>
+                </condition>
+              </supportDesc>
+              <layoutDesc>
+                <layout columns="1" writtenLines="26">
+                  <p>Scrittura disposta in una colonna irregolare, con lineazione breve e forte dipendenza dalla disposizione materiale del foglio. La trascrizione conserva le interruzioni di riga del testimone.</p>
+                </layout>
+              </layoutDesc>
+            </objectDesc>
+            <handDesc hands="2">
+              <handNote xml:id="h-dickinson" medium="ink" scope="major">
+                <p>Mano autografa di Emily Dickinson, in inchiostro, responsabile del testo poetico.</p>
+              </handNote>
+              <handNote xml:id="h-provenance" medium="ink" scope="minor">
+                <p>Mano secondaria non identificata, responsabile della nota di provenienza visibile nella terza immagine.</p>
+              </handNote>
+            </handDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origPlace>Amherst, Massachusetts</origPlace>
+              <origDate notBefore="1871" notAfter="1871" cert="medium">ca. 1871</origDate>
+              <p>Il testimone è una fair copy in inchiostro, tradizionalmente connessa alla circolazione del testo presso Thomas Wentworth Higginson.</p>
+            </origin>
+            <provenance>
+              <p>La nota di provenienza sulla terza immagine registra l'invio da Emily Dickinson a Thomas Wentworth Higginson e il successivo passaggio alla signora Lucien Howe.</p>
+            </provenance>
+          </history>
+          <additional>
+            <adminInfo>
+              <recordHist>
+                <source>Metadati ricavati dal record Amherst College Digital Collections relativo a ed0073 e dal manifest IIIF 3.0 ufficiale.</source>
+              </recordHist>
+            </adminInfo>
+            <surrogates>
+              <list>
+                <item>
+                  <ref target="https://acdc.amherst.edu/view/EmilyDickinson/ed0073">Record pubblico Amherst College Digital Collections</ref>
+                </item>
+                <item>
+                  <ref target="https://acdc.amherst.edu/do/88ef7f5a-db8c-4b6a-976c-b8a3a41c584c/metadata/iiifmanifest3cws/default.jsonld">Manifest IIIF Presentation 3.0</ref>
+                </item>
+              </list>
+            </surrogates>
+            <listBibl>
+              <head>Bibliografia e risorse di riferimento</head>
+              <biblStruct xml:id="bibl-johnson-1955">
+                <monogr>
+                  <author ref="https://www.wikidata.org/wiki/Q51061">Emily Dickinson</author>
+                  <title level="m">The Poems of Emily Dickinson</title>
+                  <editor>Thomas H. Johnson</editor>
+                  <imprint>
+                    <pubPlace>Cambridge, MA</pubPlace>
+                    <publisher>Belknap Press of Harvard University Press</publisher>
+                    <date when="1955">1955</date>
+                  </imprint>
+                </monogr>
+                <note>Identifica il componimento come Johnson Poems #311.</note>
+              </biblStruct>
+              <biblStruct xml:id="bibl-franklin-1998">
+                <monogr>
+                  <author ref="https://www.wikidata.org/wiki/Q51061">Emily Dickinson</author>
+                  <title level="m">The Poems of Emily Dickinson: Variorum Edition</title>
+                  <editor>R. W. Franklin</editor>
+                  <imprint>
+                    <pubPlace>Cambridge, MA</pubPlace>
+                    <publisher>Belknap Press of Harvard University Press</publisher>
+                    <date when="1998">1998</date>
+                  </imprint>
+                </monogr>
+                <note>Identifica il componimento come Franklin #291.</note>
+              </biblStruct>
+              <bibl xml:id="bibl-acdc-ed0073">
+                <title>It sifts from leaden sieves</title>, Amherst College Digital Collections, record ed0073.
+              </bibl>
+              <bibl xml:id="bibl-dickinsons-birds">
+                <title>It sifts from Leaden Sieves.</title>, Dickinson's Birds, poem archive record A 73 (Fr291D), limited diplomatic transcription and manuscript metadata.
+              </bibl>
+            </listBibl>
+          </additional>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>Edizione diplomatica digitale del manoscritto Amherst #73 di Emily Dickinson, realizzata in XML-TEI P5 con collegamento ai surrogati digitali IIIF e predisposizione per visualizzazione tramite EVT o caricamento in una piattaforma editoriale modulare come Aracne2.</p>
+      </projectDesc>
+      <editorialDecl>
+        <normalization method="none">
+          <p>Non sono state normalizzate maiuscole, grafie, punteggiatura o segmentazione delle righe. Eventuali normalizzazioni interpretative dovranno essere aggiunte in un secondo livello mediante <gi>choice</gi>, <gi>orig</gi> e <gi>reg</gi>.</p>
+        </normalization>
+        <punctuation marks="all">
+          <p>I dashes dickinsoniani sono conservati come caratteri nel testo e marcati, quando opportuno, con <gi>pc</gi> e attributo <att>type</att>=<val>dash</val>.</p>
+        </punctuation>
+        <quotation marks="none">
+          <p>Non sono state introdotte virgolette editoriali nel testo poetico.</p>
+        </quotation>
+        <hyphenation eol="none">
+          <p>Le interruzioni di riga seguono il manoscritto e non sono trattate come sillabazione moderna.</p>
+        </hyphenation>
+        <interpretation>
+          <p>La trascrizione è diplomatica e conserva la lineazione del testimone. I collegamenti a immagine sono al momento a livello di superficie; il tracciamento puntuale per zone IIIF potrà essere aggiunto in una fase successiva.</p>
+        </interpretation>
+      </editorialDecl>
+      <tagsDecl>
+        <rendition xml:id="dash">dash autografo dickinsoniano</rendition>
+        <rendition xml:id="provenance-note">nota di provenienza non autografa</rendition>
+      </tagsDecl>
+      <refsDecl>
+        <p>La numerazione dei versi è editoriale e funzionale alla citazione interna dell'edizione digitale; non sostituisce la lineazione materiale del manoscritto.</p>
+      </refsDecl>
+      <classDecl>
+        <taxonomy xml:id="taxonomy-themes">
+          <category xml:id="theme-nature"><catDesc>natura</catDesc></category>
+          <category xml:id="theme-snow"><catDesc>neve</catDesc></category>
+          <category xml:id="theme-bird"><catDesc>immaginario ornitologico</catDesc></category>
+          <category xml:id="theme-materiality"><catDesc>materialità della scrittura</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en">English</language>
+        <language ident="it">Italian</language>
+      </langUsage>
+      <textClass>
+        <keywords scheme="#taxonomy-themes">
+          <term corresp="#theme-nature">nature</term>
+          <term corresp="#theme-snow">snow</term>
+          <term corresp="#theme-bird">birds</term>
+          <term corresp="#theme-materiality">manuscript materiality</term>
+        </keywords>
+      </textClass>
+      <particDesc>
+        <listPerson>
+          <person xml:id="emily-dickinson" sameAs="https://www.wikidata.org/wiki/Q51061">
+            <persName>Emily Dickinson</persName>
+            <birth when="1830"/>
+            <death when="1886"/>
+          </person>
+          <person xml:id="thomas-higginson" sameAs="https://www.wikidata.org/wiki/Q719211">
+            <persName>Thomas Wentworth Higginson</persName>
+            <birth when="1823"/>
+            <death when="1911"/>
+          </person>
+          <person xml:id="camilla-panaro"><persName>Camilla Panaro</persName></person>
+          <person xml:id="antonio-corvino"><persName>Antonio Corvino</persName></person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="amherst-college" sameAs="https://www.wikidata.org/wiki/Q49116">
+            <orgName>Amherst College</orgName>
+          </org>
+          <org xml:id="amherst-asc">
+            <orgName>Amherst College Archives &amp; Special Collections</orgName>
+          </org>
+          <org xml:id="unisob" sameAs="https://www.wikidata.org/wiki/Q4003597">
+            <orgName>Università degli Studi Suor Orsola Benincasa</orgName>
+          </org>
+        </listOrg>
+      </particDesc>
+    </profileDesc>
+    <revisionDesc status="draft">
+      <change when="2026-06-24" who="#antonio-corvino">Impostazione del modello TEI da riscrivere a partire dal manoscritto e dal manifest IIIF, senza riuso della bozza non corretta.</change>
+      <change when="2026-06-24" who="#camilla-panaro">Prima versione per tesi con trascrizione diplomatica, descrizione del testimone e collegamento IIIF.</change>
+          <change when="2026-06-25" who="#antonio-corvino">Versione stabile EVT2: visualizzazione affiancata facsimile/testo; image-text linking fine lasciato come sviluppo successivo.</change>
+          <change when="2026-06-25" who="#antonio-corvino">Sostituita la codifica dei versi da l a lb+p per verificare il corretto filtraggio choice/orig/reg in EVT2.</change>
+          <change when="2026-06-25" who="#antonio-corvino">Aggiunte zone e corrispondenze lb/zone per test image-text linking in EVT2 sulla versione choice/lb con traduzione selezionabile.</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile xml:id="facsimile-ed0073" source="https://acdc.amherst.edu/do/88ef7f5a-db8c-4b6a-976c-b8a3a41c584c/metadata/iiifmanifest3cws/default.jsonld">
+    <surface xml:id="surface-1" n="1" facs="data/images/single/IMG1.1.jpg">
+      <graphic url="data/images/single/IMG1.1.jpg" mimeType="image/jpeg"/>
+      <label>It sifts from leaden sieves - Image 1</label>
+      <desc>Prima immagine del manoscritto, con l'inizio del testo poetico.</desc>
+      <zone xml:id="z001" ulx="18" uly="18" lrx="226" lry="45" corresp="#lb001"/>
+      <zone xml:id="z002" ulx="18" uly="42" lrx="226" lry="68" corresp="#lb002"/>
+      <zone xml:id="z003" ulx="18" uly="65" lrx="226" lry="91" corresp="#lb003"/>
+      <zone xml:id="z004" ulx="18" uly="88" lrx="226" lry="116" corresp="#lb004"/>
+      <zone xml:id="z005" ulx="18" uly="112" lrx="226" lry="140" corresp="#lb005"/>
+      <zone xml:id="z006" ulx="18" uly="136" lrx="226" lry="164" corresp="#lb006"/>
+      <zone xml:id="z007" ulx="18" uly="160" lrx="226" lry="188" corresp="#lb007"/>
+      <zone xml:id="z008" ulx="18" uly="184" lrx="226" lry="212" corresp="#lb008"/>
+      <zone xml:id="z009" ulx="18" uly="214" lrx="226" lry="242" corresp="#lb009"/>
+      <zone xml:id="z010" ulx="18" uly="238" lrx="226" lry="266" corresp="#lb010"/>
+      <zone xml:id="z011" ulx="18" uly="262" lrx="226" lry="290" corresp="#lb011"/>
+      <zone xml:id="z012" ulx="18" uly="285" lrx="226" lry="313" corresp="#lb012"/>
+      <zone xml:id="z013" ulx="18" uly="308" lrx="226" lry="336" corresp="#lb013"/>
+      <zone xml:id="z014" ulx="18" uly="330" lrx="226" lry="358" corresp="#lb014"/>
+    </surface>
+    <surface xml:id="surface-2" n="2" facs="data/images/single/IMG2.jpg">
+      <graphic url="data/images/single/IMG2.jpg" mimeType="image/jpeg"/>
+      <label>It sifts from leaden sieves - Image 2</label>
+      <desc>Seconda immagine del manoscritto, con la prosecuzione e la conclusione del testo poetico.</desc>
+      <zone xml:id="z015" ulx="18" uly="20" lrx="226" lry="46" corresp="#lb015"/>
+      <zone xml:id="z016" ulx="18" uly="43" lrx="226" lry="68" corresp="#lb016"/>
+      <zone xml:id="z017" ulx="18" uly="83" lrx="226" lry="111" corresp="#lb017"/>
+      <zone xml:id="z018" ulx="18" uly="106" lrx="226" lry="134" corresp="#lb018"/>
+      <zone xml:id="z019" ulx="18" uly="130" lrx="226" lry="158" corresp="#lb019"/>
+      <zone xml:id="z020" ulx="18" uly="153" lrx="226" lry="181" corresp="#lb020"/>
+      <zone xml:id="z021" ulx="18" uly="176" lrx="226" lry="204" corresp="#lb021"/>
+      <zone xml:id="z022" ulx="18" uly="200" lrx="226" lry="228" corresp="#lb022"/>
+      <zone xml:id="z023" ulx="18" uly="224" lrx="226" lry="252" corresp="#lb023"/>
+      <zone xml:id="z024" ulx="18" uly="246" lrx="226" lry="276" corresp="#lb024"/>
+    </surface>
+    <surface xml:id="surface-3" n="3" facs="data/images/single/IMG3.jpg">
+      <graphic url="data/images/single/IMG3.jpg" mimeType="image/jpeg"/>
+      <label>It sifts from leaden sieves - Image 3</label>
+      <desc>Terza immagine del manoscritto, con nota di provenienza non autografa.</desc>
+      <zone xml:id="zprov001" ulx="18" uly="292" lrx="226" lry="356" corresp="#lb-prov-001"/>
+    </surface>
+  </facsimile>
+  <text xml:lang="en">
+    <front>
+      <div type="editorial-note" xml:lang="it">
+        <head>Nota editoriale</head>
+        <p>Questa versione conserva la lineazione del testimone Amherst #73. La trascrizione è diplomatica di primo livello: non normalizza maiuscole, punteggiatura o divisione delle righe. Il legame immagine-testo è impostato a livello di superficie IIIF; le coordinate delle singole righe potranno essere aggiunte in seguito mediante <gi>zone</gi>.</p>
+      </div>
+    </front>
+    <body>
+      <div type="poem" xml:id="poem-ed0073" xml:lang="en">
+        <head>It sifts from Leaden Sieves</head>
+          <pb n="1" facs="data/images/single/IMG1.1.jpg"/>
+          <p rend="verse-lines" facs="data/images/single/IMG1.1.jpg data/images/single/IMG2.jpg">
+            <lb xml:id="lb001" n="1" facs="data/images/single/IMG1.1.jpg" corresp="#z001"/><choice><orig xml:lang="en">It sifts from</orig><reg xml:lang="it" type="translation">Setaccia da</reg></choice>
+            <lb xml:id="lb002" n="2" facs="data/images/single/IMG1.1.jpg" corresp="#z002"/><choice><orig xml:lang="en">Leaden Sieves.</orig><reg xml:lang="it" type="translation">setacci plumbei.</reg></choice>
+            <lb xml:id="lb003" n="3" facs="data/images/single/IMG1.1.jpg" corresp="#z003"/><choice><orig xml:lang="en">It powders all</orig><reg xml:lang="it" type="translation">Incipria tutto</reg></choice>
+            <lb xml:id="lb004" n="4" facs="data/images/single/IMG1.1.jpg" corresp="#z004"/><choice><orig xml:lang="en">the Wood <pc type="dash" rend="#dash">–</pc></orig><reg xml:lang="it" type="translation">il Bosco <pc type="dash" rend="#dash">–</pc></reg></choice>
+            <lb xml:id="lb005" n="5" facs="data/images/single/IMG1.1.jpg" corresp="#z005"/><choice><orig xml:lang="en">It fills with</orig><reg xml:lang="it" type="translation">Riempie di</reg></choice>
+            <lb xml:id="lb006" n="6" facs="data/images/single/IMG1.1.jpg" corresp="#z006"/><choice><orig xml:lang="en">Alabaster Wool</orig><reg xml:lang="it" type="translation">lana d’alabastro</reg></choice>
+            <lb xml:id="lb007" n="7" facs="data/images/single/IMG1.1.jpg" corresp="#z007"/><choice><orig xml:lang="en">The Wrinkles</orig><reg xml:lang="it" type="translation">le rughe</reg></choice>
+            <lb xml:id="lb008" n="8" facs="data/images/single/IMG1.1.jpg" corresp="#z008"/><choice><orig xml:lang="en">of the Road <pc type="dash" rend="#dash">–</pc></orig><reg xml:lang="it" type="translation">della strada <pc type="dash" rend="#dash">–</pc></reg></choice>
+            <lb xml:id="lb009" n="9" facs="data/images/single/IMG1.1.jpg" corresp="#z009"/><choice><orig xml:lang="en">It scatters</orig><reg xml:lang="it" type="translation">Si sparpaglia</reg></choice>
+            <lb xml:id="lb010" n="10" facs="data/images/single/IMG1.1.jpg" corresp="#z010"/><choice><orig xml:lang="en">like the Birds <pc type="dash" rend="#dash">–</pc></orig><reg xml:lang="it" type="translation">come gli uccelli <pc type="dash" rend="#dash">–</pc></reg></choice>
+            <lb xml:id="lb011" n="11" facs="data/images/single/IMG1.1.jpg" corresp="#z011"/><choice><orig xml:lang="en">Condenses like</orig><reg xml:lang="it" type="translation">si condensa come</reg></choice>
+            <lb xml:id="lb012" n="12" facs="data/images/single/IMG1.1.jpg" corresp="#z012"/><choice><orig xml:lang="en">a Flock,</orig><reg xml:lang="it" type="translation">uno stormo,</reg></choice>
+            <lb xml:id="lb013" n="13" facs="data/images/single/IMG1.1.jpg" corresp="#z013"/><choice><orig xml:lang="en">Like Juggler's</orig><reg xml:lang="it" type="translation">come fiori</reg></choice>
+            <lb xml:id="lb014" n="14" facs="data/images/single/IMG1.1.jpg" corresp="#z014"/><choice><orig xml:lang="en">Flowers situates</orig><reg xml:lang="it" type="translation">di giocoliere si posa</reg></choice>
+            <pb n="2" facs="data/images/single/IMG2.jpg"/>
+            <lb xml:id="lb015" n="15" facs="data/images/single/IMG2.jpg" corresp="#z015"/><choice><orig xml:lang="en">Upon a Baseless</orig><reg xml:lang="it" type="translation">su un arco</reg></choice>
+            <lb xml:id="lb016" n="16" facs="data/images/single/IMG2.jpg" corresp="#z016"/><choice><orig xml:lang="en">Arc.</orig><reg xml:lang="it" type="translation">senza base.</reg></choice>
+            <lb xml:id="lb017" n="17" facs="data/images/single/IMG2.jpg" corresp="#z017"/><choice><orig xml:lang="en">It traverses, yet</orig><reg xml:lang="it" type="translation">Attraversa, eppure</reg></choice>
+            <lb xml:id="lb018" n="18" facs="data/images/single/IMG2.jpg" corresp="#z018"/><choice><orig xml:lang="en">halts <pc type="dash" rend="#dash">–</pc></orig><reg xml:lang="it" type="translation">si arresta <pc type="dash" rend="#dash">–</pc></reg></choice>
+            <lb xml:id="lb019" n="19" facs="data/images/single/IMG2.jpg" corresp="#z019"/><choice><orig xml:lang="en">Disperses while</orig><reg xml:lang="it" type="translation">si disperde mentre</reg></choice>
+            <lb xml:id="lb020" n="20" facs="data/images/single/IMG2.jpg" corresp="#z020"/><choice><orig xml:lang="en">it stays.</orig><reg xml:lang="it" type="translation">rimane.</reg></choice>
+            <lb xml:id="lb021" n="21" facs="data/images/single/IMG2.jpg" corresp="#z021"/><choice><orig xml:lang="en">Then curls itself</orig><reg xml:lang="it" type="translation">Poi si avvolge</reg></choice>
+            <lb xml:id="lb022" n="22" facs="data/images/single/IMG2.jpg" corresp="#z022"/><choice><orig xml:lang="en">in Capricorn <pc type="dash" rend="#dash">–</pc></orig><reg xml:lang="it" type="translation">nel Capricorno <pc type="dash" rend="#dash">–</pc></reg></choice>
+            <lb xml:id="lb023" n="23" facs="data/images/single/IMG2.jpg" corresp="#z023"/><choice><orig xml:lang="en">Denying that</orig><reg xml:lang="it" type="translation">negando ciò</reg></choice>
+            <lb xml:id="lb024" n="24" facs="data/images/single/IMG2.jpg" corresp="#z024"/><choice><orig xml:lang="en">it was</orig><reg xml:lang="it" type="translation">che era.</reg></choice>
+          </p>
+      </div>
+      <pb n="3" facs="data/images/single/IMG3.jpg"/><div type="provenance-note" xml:id="provenance-note-ed0073" xml:lang="en" facs="data/images/single/IMG3.jpg">
+        <head>Nota di provenienza</head>
+        <ab hand="#h-provenance" rend="#provenance-note">Sent by Emily Dickinson to T. W. Higginson &amp; by him given to Mrs Lucien Howe, Cambridge, Jan. 31, 1897.</ab>
+      </div>
+    </body>
+    <back>
+      <div type="apparatus" xml:lang="it">
+        <head>Apparato e verifiche aperte</head>
+        <list>
+          <item>La lezione <q>Flowers</q> in <ref target="#poem-ed0073">v. 14</ref> va mantenuta per il testimone Amherst #73; in altre tradizioni o stampe circola anche la lezione <q>Figures</q>.</item>
+          <item>Il collegamento IIIF è stato costruito a livello di superficie. Per una pubblicazione scientifica avanzata si raccomanda una seconda fase con coordinate <gi>zone</gi> riga per riga.</item>
+          <item>La nota di provenienza è distinta dal testo poetico perché attribuibile a mano non autografa.</item>
+          <item>Per ragioni di compatibilità con EVT2, i versi sono visualizzati mediante <gi>lb</gi> all’interno di un <gi>p</gi> con <att>rend</att>=<val>verse-lines</val>. Ciascun <gi>lb</gi> introduce un <gi>choice</gi>, dove <gi>orig</gi> contiene la trascrizione diplomatica inglese e <gi>reg</gi>, marcato con <att>type</att>=<val>translation</val> e <att>xml:lang</att>=<val>it</val>, contiene la traduzione italiana.</item>
+        </list>
+      </div>
+    </back>
+  </text>
+</TEI>
